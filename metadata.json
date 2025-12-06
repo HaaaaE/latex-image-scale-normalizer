@@ -1,0 +1,5 @@
+{
+  "name": "LaTeX Image Scale Normalizer",
+  "description": "A tool to calculate consistent LaTeX image widths by normalizing font sizes across multiple screenshots.",
+  "requestFramePermissions": []
+}
